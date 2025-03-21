@@ -1,1 +1,1 @@
-[Home](This link) will take you home.
+[This link](Home) will take you home.
